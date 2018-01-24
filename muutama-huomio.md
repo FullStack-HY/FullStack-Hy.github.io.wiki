@@ -1,5 +1,3 @@
-## Muutama huomio
-
 ### setState on asynkrooninen
 
 Muutamat ovat jo törmänneet siihen, että **React kutsuu funktiota setState asynkroonisesti**, eli jos meillä on seuraava koodi
