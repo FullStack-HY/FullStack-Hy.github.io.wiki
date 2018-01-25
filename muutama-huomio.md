@@ -47,11 +47,10 @@ VS Code -plugineina löytyy myös hyödyllisiä valmiiksi määriteltyjä snippe
 
 ### Pakolliset tehtävät, tehtävien vaikutus arvosanaan
 
-Joissain yhteyksissä on ollut pientä epäselvyyttä mitä tiettyjen tehtävien pakollisuus tarkoittaa, ja mikä eipakollisten tehtävien rooli on. Tarkennusta asiaan tehtävien sivun [alussa](/tehtävät)
+Joissain yhteyksissä on ollut pientä epäselvyyttä mitä tiettyjen tehtävien pakollisuus tarkoittaa, ja mikä eipakollisten tehtävien rooli on. Tarkennusta asiaan tehtävien sivun [alussa](https://fullstack-hy.github.io/tehtävät/)
 
 ### linkkivinkit
 
 Kurssisivun alaisuudessa on nyt [osio](https://fullstack-hy.github.io/linkit/), jonne kaikkien toivotaan lisäilevät hydylliseksi kokemiaan linkkejä. Lisääminen onnistuu tekemällä pull request [tänne](https://github.com/FullStack-HY/FullStack-Hy.github.io/blob/master/linkit.md)
 
 Kun lisäät linkin, laita linkin yhteyteen pieni kuvaus mitä linkin takaa löytyy.
-
