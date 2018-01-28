@@ -55,9 +55,9 @@ class App extends React.Component {
     return (
       <div>
         <h2>anna palautetta</h2>
-        <button onClick={this.klik('hy')}>hyvä</button>
-        <button onClick={this.klik('ne')}>neutraali</button>
-        <button onClick={this.klik('hu')}>huono</button>
+        <button onClick={this.klik('good')}>hyvä</button>
+        <button onClick={this.klik('ok')}>neutraali</button>
+        <button onClick={this.klik('bad')}>huono</button>
         <Statistiikka />
       </div>
     )
