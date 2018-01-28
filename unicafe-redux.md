@@ -18,27 +18,28 @@ const Statistiikka = () => {
     <div>
       <h2>statistiikka</h2>
       <table>
-
-        <tr>
-          <td>hyvä</td>
-          <td></td>
-        </tr>
-        <tr>
-          <td>neutraali</td>
-          <td></td>
-        </tr>
-        <tr>
-          <td>huono</td>
-          <td></td>
-        </tr>
-        <tr>
-          <td>keskiarvo</td>
-          <td></td>
-        </tr>
-        <tr>
-          <td>positiivisia</td>
-          <td></td>
-        </tr>
+        <tbody>
+          <tr>
+            <td>hyvä</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td>neutraali</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td>huono</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td>keskiarvo</td>
+            <td></td>
+          </tr>
+          <tr>
+            <td>positiivisia</td>
+            <td></td>
+          </tr>
+        </tbody>
       </table>
 
       <button>nollaa tilasto</button>
