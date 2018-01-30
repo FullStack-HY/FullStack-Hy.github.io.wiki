@@ -123,7 +123,7 @@ class App extends React.Component {
       <Container>
         <Router>
           <div>
-            <Menu>
+            <Menu inverted>
               <Menu.Item link>
                 <Link to="/">home</Link>
               </Menu.Item>
