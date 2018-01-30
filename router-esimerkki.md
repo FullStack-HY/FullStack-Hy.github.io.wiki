@@ -47,8 +47,8 @@ const Users = ({notes}) => (
 )
 
 const Login = ({onLogin, history}) => {
-  const onSubmit = (e) => {
-    e.preventDefault()
+  const onSubmit = (event) => {
+    event.preventDefault()
     onLogin('mluukkai')
     history.push('/')
   }
@@ -59,10 +59,10 @@ const Login = ({onLogin, history}) => {
       <div>
         username: <input />
       </div>
-        <div>
-          password: <input type='password'/>
-        </div>      
-      <button>login</button>
+      <div>
+        password: <input type='password'/>
+      </div>      
+      <button type="submit">login</button>
     </form>
   </div>
 )}
